@@ -1,4 +1,4 @@
-# `$ whoami` → Christian
+# `$ whoami` > Christian
 
 **Cybersecurity MSc from Politecnico di Torino.**
 
